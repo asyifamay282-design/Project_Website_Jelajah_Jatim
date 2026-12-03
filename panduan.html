@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Panduan | Jelajah Jawa Timur</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="logo" href="index.html">⛰ <span>Jelajah<br>Jawa Timur</span></a>
+            <nav><ul><li><a href="index.html">Beranda</a></li><li><a href="destinasi.html">Destinasi</a></li><li><a href="panduan.html" class=active>Panduan</a></li></ul></nav>
+            <a class="btn-explore" href="destinasi.html">EXPLORE →</a>
+        </header>
+    <main>
+        <section class="hero" style="background-image:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.45)),url('images/background_selecta.jpg');background-position:center 28%" role="img" ...>
+            <div class="hero-text"><h1>Panduan Wisata<br>Jawa Timur</h1><p>Persiapan yang tepat perjalanan lebih menyenangkan.</p></div>
+        </section>
+        <section class="section"><h2>Sebelum Berwisata</h2><p class="sub">Pastikan Anda sudah mempersiapkan beberapa hal penting berikut:</p>
+            <div class="icons">
+                <div class="icon-box"><span aria-hidden="true">📷</span><p>Siapkan perlengkapan kamera.</p></div>
+                <div class="icon-box"><span aria-hidden="true">🥾</span><p>Gunakan alas kaki yang nyaman.</p></div>
+                <div class="icon-box"><span aria-hidden="true">🧴</span><p>Bawa air minum.</p></div>
+                <div class="icon-box"><span aria-hidden="true">🛡️</span><p>Jaga kesehatan dan kebugaran.</p></div>
+            </div>
+        <hr>
+        </section>
+        <section class="section split">
+            <div>
+                <h2>Rekomendasi Waktu Kunjungan</h2>
+                <p>Waktu terbaik untuk berwisata di Jawa Timur adalah pada musim kemarau (April–Oktober).</p>
+            <div class="pill">
+                <strong>April–Oktober</strong>
+                <br>
+                <small>Musim kemarau, cuaca cerah</small>
+            </div>
+                    <h2>Tips Perjalanan</h2>
+                    <ul class="tips">
+                        <li>Rencanakan rute dan transportasi dengan baik.</li>
+                        <li>Hormati budaya lokal dan jaga kebersihan.</li>
+                        <li>Gunakan tabir surya dan perlindungan diri.</li>
+                        <li>Siapkan dana yang cukup.</li>
+                    </ul>
+            </div>
+        <img src="images/curug2.jpg" alt="Air terjun dikelilingi hutan hijau"></section>
+            <section class="section">
+                <div class="form-box"><h2>Punya Pertanyaan?</h2>
+                    <p>Isi form berikut untuk mendapatkan informasi lebih lanjut tentang wisata di Jawa Timur.</p>
+                <form id="form-tanya" action="#" method="get">
+                    <label for="nama">Nama Lengkap</label><input type="text" id="nama" name="nama" required>
+                    <label for="email">Email</label><input type="email" id="email" name="email" required>
+                    <label for="tanya">Pertanyaan</label><textarea id="tanya" name="tanya" rows="4" required></textarea>
+                    <button type="submit">✈ Kirim Pertanyaan</button>
+                </form>
+                </div>
+            </section>
+            </main>
+            <footer class="site-footer">
+                <div class="footer-grid">
+                    <div><strong class="logo-text">⛰ Jelajah Jawa Timur</strong><p>Discover the Beauty<br>of East Java</p></div>
+                    <div><h4>Menu</h4>
+                        <ul>
+                            <li><a href="index.html">Beranda</a></li>
+                            <li><a href="destinasi.html">Destinasi</a></li>
+                            <li><a href="panduan.html">Panduan</a></li>
+                        </ul>
+                    </div>
+                    <div><h4>Kontak</h4>
+                        <p>info@jelajahjatim.id<br>+62 812 3471 0910<br>Madiun, Indonesia</p>
+                    </div>
+                </div>
+                <p class="copy">©2026 Jelajah Jawa Timur. All rights reserved.</p>
+            </footer>
+            <script>
+                const formTanya = document.getElementById("form-tanya");
+                formTanya.addEventListener("submit", function (e) {
+                    e.preventDefault();
+                    alert("Terima kasih! Pertanyaan Anda telah terkirim.");
+                    formTanya.reset();
+                });
+</script>
+    </body>
+</html>
